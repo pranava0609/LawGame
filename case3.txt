@@ -1,0 +1,83 @@
+[HEADER]
+CASE 3 OF 3: Donoghue v. Stevenson (1932)
+Charge: Negligence / Duty of Care
+
+[LESSON]
+LEGAL LESSON: DUTY OF CARE
+You have a duty to avoid harming people who could reasonably
+be affected by what you do - even if you do not know them.
+
+[SITUATION]
+THE SITUATION:
+May Donoghue's friend buys her a ginger beer at a cafe.
+Dark glass bottle - you cannot see inside.
+She drinks half. Friend pours the rest. A decomposed snail floats out.
+Donoghue gets violently ill and sues the manufacturer.
+But she never bought anything from him. Her friend did.
+The manufacturer says: not my problem.
+
+[PROSECUTION]
+PROSECUTION:
+  "She could not see inside that bottle. Only the manufacturer
+   could have caught that snail. He made it. He owns it."
+
+[DEFENSE]
+DEFENSE:
+  "She never bought anything from me. Zero contract.
+   Zero responsibility. That has been the law for centuries."
+
+[EVIDENCE]
+EVIDENCE:
+  [1] Dark opaque bottle - impossible to see inside before pouring
+  [2] Bottle was sealed at the factory
+  [3] Donoghue had NO contract with the manufacturer
+  [4] No quality inspection process existed at the factory
+
+[BAILIFF]
+BAILIFF TIP:
+Old law said you could only sue someone you had a direct deal with.
+This case asked: is that still fair when the manufacturer caused the harm?
+
+[VERDICTS]
+YOUR VERDICT:
+  1. Stevenson IS liable
+     He made it. He should answer for it. Contract or not.
+
+  2. Stevenson NOT liable
+     No contract, no duty. Sue the cafe instead.
+
+  3. Limited liability
+     Duty exists only because the sealed bottle made inspection impossible.
+
+[OUTCOME]
+WHAT ACTUALLY HAPPENED:
+Court ruled FOR Donoghue. 3 to 2 decision.
+Lord Atkin's opinion became the foundation of modern consumer law.
+
+[QUOTE]
+FAMOUS QUOTE:
+"You must take reasonable care to avoid acts which you can
+ reasonably foresee would injure your neighbour."
+  - Lord Atkin
+
+[QUESTIONS]
+Why could Donoghue not easily sue under old law?
+The neighbour principle means:
+This case is important because it:
+
+[CHOICES1]
+  1. She had no witnesses
+  2. She had no contract with the manufacturer
+
+[CHOICES2]
+  1. Only help people who live near you
+  2. Take care not to harm anyone you can reasonably foresee
+
+[CHOICES3]
+  1. Invented punitive damages
+  2. Created the foundation of consumer protection law
+
+[FEEDBACK]
+Old law required a direct contract between the two parties to sue.
+Neighbour means anyone foreseeably affected by your actions.
+It gave consumers the right to sue manufacturers directly.

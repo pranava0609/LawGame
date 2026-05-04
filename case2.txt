@@ -1,0 +1,81 @@
+[HEADER]
+CASE 2 OF 3: Palsgraf v. Long Island Railroad (1928)
+Charge: Negligence / Proximate Cause
+
+[LESSON]
+LEGAL LESSON: PROXIMATE CAUSE
+You are only responsible for harm you could REASONABLY have predicted.
+Not every consequence. Just foreseeable ones.
+
+[SITUATION]
+THE SITUATION:
+A man runs late for his train. Railroad workers help him jump on
+as it pulls away. He drops his bag - secretly full of fireworks.
+They explode. A scale at the far end of the platform falls and hits
+Helen Palsgraf, who was just standing there. Now she is suing.
+
+[PROSECUTION]
+PROSECUTION:
+  "Their workers caused the whole thing. No help boarding =
+   no explosion = no injured woman. They started it."
+
+[DEFENSE]
+DEFENSE:
+  "Fireworks in a plain bag? A falling scale? A stranger across
+   the platform? Nobody could have seen that coming."
+
+[EVIDENCE]
+EVIDENCE:
+  [1] Workers admitted to helping him board the moving train
+  [2] The bag looked completely ordinary from the outside
+  [3] Palsgraf was standing far from where the incident happened
+  [4] No worker could even see Palsgraf from where they stood
+
+[BAILIFF]
+BAILIFF TIP:
+Actual cause - did they start it? Yes.
+Proximate cause - could they predict THIS specific harm?
+That is the real legal question here.
+
+[VERDICTS]
+YOUR VERDICT:
+  1. Railroad IS liable
+     They started the chain. They own every link in it.
+
+  2. Railroad NOT liable
+     Way too unpredictable. Not their fault.
+
+  3. Partial liability
+     Split blame between the railroad and the passenger.
+
+[OUTCOME]
+WHAT ACTUALLY HAPPENED:
+Court ruled FOR the Railroad. 4 to 3 decision.
+Judge Cardozo wrote one of the most famous opinions in legal history.
+
+[QUOTE]
+FAMOUS QUOTE:
+"The risk reasonably to be perceived defines the duty to be obeyed."
+  - Judge Cardozo
+
+[QUESTIONS]
+Proximate cause asks:
+The railroad won because:
+Who wrote the famous majority opinion?
+
+[CHOICES1]
+  1. Did you cause anything at all?
+  2. Was the harm foreseeable?
+
+[CHOICES2]
+  1. Their workers did nothing wrong
+  2. Palsgraf's injury was not a foreseeable result
+
+[CHOICES3]
+  1. Judge Andrews
+  2. Judge Cardozo
+
+[FEEDBACK]
+It asks whether the harm was a foreseeable result of the action.
+The harm to Palsgraf was too remote and unpredictable.
+Judge Cardozo wrote the landmark majority opinion.

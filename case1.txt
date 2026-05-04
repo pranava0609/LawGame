@@ -1,0 +1,95 @@
+[HEADER]
+CASE 1 OF 3: Katko v. Briney (1971)
+Charge: Battery / Excessive Force in Defense of Property
+
+[LESSON]
+LEGAL LESSON: TORT LAW AND REASONABLE FORCE
+A tort is a civil wrong — not a crime, but a private lawsuit for harm caused.
+The law allows property owners to protect what is theirs.
+It does not allow them to use force beyond what is reasonable.
+
+[SITUATION]
+THE SITUATION:
+An elderly couple's farmhouse had been broken into for ten years.
+Fed up, they rigged a spring-loaded shotgun to fire when the bedroom door opened.
+No warning was posted. A man broke in to collect antique bottles.
+He opened the door, was shot in the leg, and spent 40 days in the hospital.
+Now he is permanently disabled — and suing.
+
+[PROSECUTION]
+PROSECUTION:
+  "Yes, he trespassed. But a hidden shotgun fires on anyone who opens that door —
+   a child, a neighbor, a firefighter. My client lost the use of his leg at 26.
+   The law has limits. The Brineys crossed them."
+
+[DEFENSE]
+DEFENSE:
+  "Ten years of break-ins and the law did nothing. They aimed at the legs,
+   not the chest. They showed restraint. And Katko was committing a crime.
+   Should a burglar collect $30,000 for getting hurt while robbing someone?"
+
+[EVIDENCE]
+EVIDENCE:
+  [1] Police reports confirmed 10+ years of repeated break-ins at the property
+  [2] No warning signs about the spring gun were posted anywhere
+  [3] The shotgun was completely hidden — invisible from outside the bedroom
+  [4] The Brineys were not home — they lived miles away
+  [5] Katko carried no weapons — his stated goal was collecting antique bottles
+  [6] The gun was aimed at leg height — intent to injure, not kill
+
+[BAILIFF]
+BAILIFF TIP:
+Reasonable force must match the actual threat.
+A spring gun cannot assess danger — it fires on everyone equally.
+A hidden trap gives no warning and no chance to retreat.
+That indiscriminate quality is exactly what courts call unreasonable.
+
+[VERDICTS]
+YOUR VERDICT:
+  1. Rule FOR Briney — Dismiss
+     Property owners may defend their land by any means. Katko assumed the risk.
+
+  2. Rule FOR Katko — Full damages ($30,000)
+     The spring gun was excessive. Human safety outweighs property rights.
+
+  3. Rule FOR Katko — Reduced damages ($15,000)
+     The Brineys acted wrongly, but Katko bears partial responsibility too.
+
+[OUTCOME]
+WHAT ACTUALLY HAPPENED:
+The Iowa Supreme Court ruled FOR Katko.
+Compensatory damages: $20,000
+Punitive damages:     $10,000
+Total awarded:        $30,000
+
+Aftermath: Rural neighbors held fundraisers to help the Brineys pay.
+Several states tried passing laws to legalize deadly force for property defense.
+Most were struck down. The case is now taught in every first-year law school.
+
+[QUOTE]
+FAMOUS QUOTE:
+"The law has always placed a higher value upon human safety
+ than upon mere rights in property."
+  - Iowa Supreme Court, 1971
+
+[QUESTIONS]
+What type of damages are meant to punish, not just repay?
+The Brineys' biggest legal mistake was:
+A trespasser injured by a hidden trap is an example of:
+
+[CHOICES1]
+  1. Compensatory damages
+  2. Punitive damages
+
+[CHOICES2]
+  1. Owning a shotgun
+  2. Posting no warning about the hidden trap
+
+[CHOICES3]
+  1. A criminal matter only
+  2. Excessive force — a civil tort
+
+[FEEDBACK]
+Compensatory damages only repay losses. Punitive damages punish reckless behavior.
+Owning the gun was legal. The hidden trap with no warning was the fatal mistake.
+Katko's trespass was criminal — but the Brineys' response is a separate civil tort.
